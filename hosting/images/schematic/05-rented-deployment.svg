@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="952" viewBox="0 0 1280 952" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Rented VMs · Deployment</title><desc id="desc">Applications and their shared data VM depend on one rental account. Keep backups and a Git mirror elsewhere.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#106374"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="952" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="260" y="157" width="806" height="765" rx="3" fill="#f4f8fa" stroke="#106374" stroke-width="1.8"/>
+<text x="498" y="189" text-anchor="start" font-size="19" font-weight="700" fill="#106374" letter-spacing="0.8">RENTAL ACCOUNT  /  PRIVATE NETWORK</text>
+<path d="M185.0 69L298.0 69" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="241.5" y="59" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >HTTPS</text>
+<path d="M524.0 69L727.0 69" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="625.5" y="59" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >fetch assets</text>
+<path d="M411 118L411 247" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="396" y="188.5" text-anchor="end" font-size="18" font-weight="700" fill="#106374" >HTTPS</text>
+<path d="M411 345L411 472" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="396" y="414.5" text-anchor="end" font-size="18" font-weight="700" fill="#106374" >forward</text>
+<path d="M411 570L411 721" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="396" y="651.5" text-anchor="end" font-size="18" font-weight="700" fill="#106374" >DB client</text>
+<path d="M543.0 521L761.5 521" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="652.25" y="511" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >OIDC</text>
+<path d="M888 345L888 407L487 407L487 472" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="687.5" y="397" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >deploy</text>
+<path d="M1074.0 296L1016.5 296" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M288.0 770L194.5 770" fill="none" stroke="#086b60" stroke-width="2.6" marker-end="url(#green)" stroke-linejoin="round"/>
+<path d="M888 721L888 648L493 648L493 570" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="690.5" y="638" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >API</text>
+<g data-node="v">
+<g transform="translate(29.0 32.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="154" height="73" rx="36.5" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="106" y="76" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Clients</text>
+</g>
+<g data-node="edge">
+<g transform="translate(300.0 22.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="94" rx="47.0" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="411" y="62" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Cloudflare</text>
+<text x="411" y="89" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Public edge</text>
+</g>
+<g data-node="site">
+<g transform="translate(729.0 22.0)" stroke="#106374" stroke-width="2.2">
+<path d="M0 0H254V85C157.48 60 96.52 111 0 85Z" fill="#ffffff" />
+</g>
+<text x="856" y="57" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Static origin</text>
+<text x="856" y="84" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Object storage</text>
+</g>
+<g data-node="lb">
+<g transform="translate(281.0 249.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="260" height="94" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="411" y="289" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Load balancer</text>
+<text x="411" y="316" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Public route</text>
+</g>
+<g data-node="app">
+<g transform="translate(281.0 474.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="260" height="94" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="411" y="514" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Application VMs</text>
+<text x="411" y="541" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Forum, chat, forms</text>
+</g>
+<g data-node="db">
+<g transform="translate(290.0 723.0)" stroke="#106374" stroke-width="2.2">
+<path d="M0 10V84C0 97 242 97 242 84V10Z" fill="#ffffff" />
+<ellipse cx="121.0" cy="10" rx="121.0" ry="9" fill="#ffffff"/>
+</g>
+<text x="411" y="769" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Data VM</text>
+<text x="411" y="796" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >DB + cache</text>
+</g>
+<g data-node="id">
+<g transform="translate(763.5 474.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="249" height="94" rx="47.0" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="888" y="514" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Login service</text>
+<text x="888" y="541" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Account mappings</text>
+</g>
+<g data-node="job">
+<g transform="translate(761.5 249.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="253" height="94" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+<path d="M11 0V94M242 0V94" fill="none" />
+</g>
+<text x="888" y="289" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Private runner</text>
+<text x="888" y="316" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Private deploy</text>
+</g>
+<g data-node="git">
+<g transform="translate(1076.0 249.0)" stroke="#19344b" stroke-width="2.2">
+<path d="M0 0H194V85C120.28 60 73.72 111 0 85Z" fill="#ffffff" />
+</g>
+<text x="1173" y="284" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >GitHub + CI</text>
+<text x="1173" y="311" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Registry</text>
+</g>
+<g data-node="back">
+<g transform="translate(25.5 723.0)" stroke="#086b60" stroke-width="2.2">
+<path d="M0 10V84C0 97 167 97 167 84V10Z" fill="#ebf8f4" />
+<ellipse cx="83.5" cy="10" rx="83.5" ry="9" fill="#ebf8f4"/>
+</g>
+<text x="109" y="769" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Backup</text>
+<text x="109" y="796" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Off-site</text>
+</g>
+<g data-node="aux">
+<g transform="translate(765.0 723.0)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="246" height="94" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+<path d="M11 0V94M235 0V94" fill="none" />
+</g>
+<text x="888" y="763" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Bot workers</text>
+<text x="888" y="790" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Scoped API</text>
+</g>
+<text x="653" y="879" text-anchor="middle" font-size="19" font-weight="700" fill="#086b60" >Keep a Git mirror outside the rental account.</text>
+</svg>

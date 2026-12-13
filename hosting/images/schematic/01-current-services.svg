@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="846" viewBox="0 0 1280 846" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Where services run today</title><desc id="desc">GitHub Pages hosts the website with no standby. Cloudflare D1 stores live signups. Vercel hosts the forum. The Rocky Linux Foundation hosts Mattermost.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#106374"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="846" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="24" y="24" width="1232" height="441" rx="3" fill="#f4f8fa" stroke="#106374" stroke-width="1.8"/>
+<text x="46" y="56" text-anchor="start" font-size="19" font-weight="700" fill="#106374" letter-spacing="0.8">WEBSITE AND LIVE SIGNUPS</text>
+<rect x="24" y="493" width="1232" height="315" rx="3" fill="#fff6e7" stroke="#964619" stroke-width="1.8"/>
+<text x="46" y="525" text-anchor="start" font-size="19" font-weight="700" fill="#964619" letter-spacing="0.8">FORUM AND CHAT</text>
+<path d="M282.0 144L365.0 144" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="323.5" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >auth</text>
+<path d="M591.0 144L677.0 144" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="634.0" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >source</text>
+<path d="M903.0 144L987.0 144" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="945.0" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >ship</text>
+<path d="M282.0 267L365.0 267" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="323.5" y="257" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >POST</text>
+<path d="M591.0 267L677.0 267" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="634.0" y="257" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >write</text>
+<path d="M282.0 390L365.0 390" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="323.5" y="380" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >opt-in</text>
+<path d="M591.0 390L677.0 390" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="634.0" y="380" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >write</text>
+<path d="M279.0 620L472.0 620" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="375.5" y="610" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >hosted by</text>
+<path d="M279.0 745L472.0 745" fill="none" stroke="#106374" stroke-width="2.6" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="375.5" y="735" text-anchor="middle" font-size="18" font-weight="700" fill="#106374" >hosted by</text>
+<g data-node="a0">
+<g transform="translate(58.0 107.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="36.5" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="169" y="151" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Editor Worker</text>
+</g>
+<g data-node="b0">
+<g transform="translate(367.0 107.5)" stroke="#106374" stroke-width="2.2">
+<path d="M0 0H222V64C137.64 39 84.36 90 0 64Z" fill="#ffffff" />
+</g>
+<text x="478" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >GitHub</text>
+</g>
+<g data-node="c0">
+<g transform="translate(679.0 107.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+<path d="M11 0V73M211 0V73" fill="none" />
+</g>
+<text x="790" y="151" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Astro build</text>
+</g>
+<g data-node="pub">
+<g transform="translate(989.0 107.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="1100" y="139" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >GitHub Pages</text>
+<text x="1100" y="165" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Live website</text>
+</g>
+<g data-node="a1">
+<g transform="translate(58.0 230.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="169" y="274" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Website</text>
+</g>
+<g data-node="b1">
+<g transform="translate(367.0 230.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="478" y="274" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Forms Worker</text>
+</g>
+<g data-node="c1">
+<g transform="translate(679.0 230.5)" stroke="#106374" stroke-width="2.2">
+<path d="M0 10V63C0 76 222 76 222 63V10Z" fill="#ffffff" />
+<ellipse cx="111.0" cy="10" rx="111.0" ry="9" fill="#ffffff"/>
+</g>
+<text x="790" y="280" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >D1</text>
+</g>
+<g data-node="a2">
+<g transform="translate(58.0 353.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="169" y="397" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Forum</text>
+</g>
+<g data-node="b2">
+<g transform="translate(367.0 353.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="478" y="397" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Forms Worker</text>
+</g>
+<g data-node="c2">
+<g transform="translate(679.0 353.5)" stroke="#106374" stroke-width="2.2">
+<path d="M0 10V63C0 76 222 76 222 63V10Z" fill="#ffffff" />
+<ellipse cx="111.0" cy="10" rx="111.0" ry="9" fill="#ffffff"/>
+</g>
+<text x="790" y="403" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >D1</text>
+</g>
+<g data-node="cf">
+<g transform="translate(55.0 583.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="36.5" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="166" y="627" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Forum</text>
+</g>
+<g data-node="v">
+<g transform="translate(474.0 573.0)" stroke="#964619" stroke-width="2.2">
+<rect x="0" y="0" width="300" height="94" rx="2" fill="#fff6e7" stroke="#964619" stroke-width="2"/>
+</g>
+<text x="624" y="613" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Vercel</text>
+<text x="624" y="640" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Forum host</text>
+</g>
+<g data-node="chat">
+<g transform="translate(55.0 708.5)" stroke="#106374" stroke-width="2.2">
+<rect x="0" y="0" width="222" height="73" rx="2" fill="#ffffff" stroke="#106374" stroke-width="2"/>
+</g>
+<text x="166" y="752" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Mattermost</text>
+</g>
+<g data-node="ec">
+<g transform="translate(474.0 698.0)" stroke="#964619" stroke-width="2.2">
+<rect x="0" y="0" width="300" height="94" rx="2" fill="#fff6e7" stroke="#964619" stroke-width="2"/>
+</g>
+<text x="624" y="738" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Rocky Linux Foundation</text>
+<text x="624" y="765" text-anchor="middle" font-size="19" font-weight="400" fill="#19344b" >Chat host</text>
+</g>
+<text x="1090" y="283" text-anchor="middle" font-size="21" font-weight="700" fill="#106374" >Same database</text>
+<text x="1090" y="315" text-anchor="middle" font-size="21" font-weight="400" fill="#19344b" >Two entry points</text>
+<text x="1010" y="677" text-anchor="middle" font-size="22" font-weight="700" fill="#964619" >No standby site</text>
+</svg>

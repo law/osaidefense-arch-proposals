@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="996" viewBox="0 0 1280 996" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Recovery without the original host</title><desc id="desc">Use independent credentials to publish the saved site, restore sign-in and reopen chat before the forum. Verify access externally and restart backups. The console only helps with hardware faults.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#2058ae"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="996" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="22" y="26" width="1236" height="227" rx="22" fill="#ebf8f4" stroke="#adddd1" stroke-width="1.8"/>
+<text x="44" y="58" text-anchor="start" font-size="19" font-weight="700" fill="#086b60" letter-spacing="0.8">BEFORE LOSS   /   INDEPENDENT OF THE PRIMARY HOST</text>
+<rect x="25" y="287" width="1231" height="412" rx="22" fill="#edf5ff" stroke="#bed6ee" stroke-width="1.8"/>
+<text x="47" y="319" text-anchor="start" font-size="19" font-weight="700" fill="#2058ae" letter-spacing="0.8">AFTER LOSS   /   USE A NEW HOSTING ACCOUNT</text>
+<rect x="25" y="733" width="1231" height="241" rx="22" fill="#fff6e7" stroke="#f1d6ae" stroke-width="1.8"/>
+<text x="47" y="765" text-anchor="start" font-size="19" font-weight="700" fill="#964619" letter-spacing="0.8">HARDWARE FAULT ONLY</text>
+<path d="M252 413L581 413" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="416.5" y="403" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >saved files</text>
+<path d="M677 413L1012 413" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="844.5" y="403" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >new host</text>
+<path d="M1060 523L1060 549" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<path d="M1012 593L677 593" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="844.5" y="583" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >verify</text>
+<path d="M252 851L581 851" fill="none" stroke="#964619" stroke-width="3.4" marker-end="url(#dash)" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<text x="416.5" y="841" text-anchor="middle" font-size="18" font-weight="700" fill="#964619" >repair only</text>
+<g data-node="site">
+<g transform="translate(180 132) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="25" rx="1"/><path d="M-18 -9H18M-13 -12.5H-10M-8 -12.5H-5M-5 9V16M5 9V16M-11 16H11"/>
+</g>
+<text x="180" y="200" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Saved website</text>
+<text x="180" y="229" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Approved release</text>
+</g>
+<g data-node="source">
+<g transform="translate(486 132) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="-11" cy="-14" r="3.5"/><circle cx="11" cy="0" r="3.5"/><circle cx="11" cy="14" r="3.5"/><path d="M-7.5 -14H-4Q0 -14 0 -10V10Q0 14 4 14H7.5M0 -4Q0 0 4 0H7.5"/>
+</g>
+<text x="486" y="200" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Source + config</text>
+<text x="486" y="229" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Release images</text>
+</g>
+<g data-node="back">
+<g transform="translate(790 132) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<path d="M0 -18A18 18 0 1 1 -7 -16.6M-17 -17H-6V-6M0 -10V0L8 5"/>
+</g>
+<text x="790" y="200" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Encrypted copies</text>
+<text x="790" y="229" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Accounts + data</text>
+</g>
+<g data-node="kit">
+<g transform="translate(1096 132) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-3 13H-13V-17H13V13H11M-9 -11H9M-9 -6H1M1 9V18L5 15L9 18V9"/><circle cx="5" cy="4" r="6"/>
+</g>
+<text x="1096" y="200" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Recovery kit</text>
+<text x="1096" y="229" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >DNS, keys, runbook</text>
+</g>
+<g data-node="0">
+<g transform="translate(204 413) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M0 -18L15 -12V-1Q15 11 0 18Q-15 11 -15 -1V-12ZM-8 -1L-2 5L8 -6"/>
+</g>
+<text x="204" y="481" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >1   Verify access</text>
+<text x="204" y="510" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Keys, DNS, payment</text>
+</g>
+<g data-node="1">
+<g transform="translate(629 413) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="25" rx="1"/><path d="M-18 -9H18M-13 -12.5H-10M-8 -12.5H-5M-5 9V16M5 9V16M-11 16H11"/>
+</g>
+<text x="629" y="481" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >2   Publish site</text>
+<text x="629" y="510" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Check TLS, switch DNS</text>
+</g>
+<g data-node="2">
+<g transform="translate(1060 413) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-12" y="-18" width="24" height="36" rx="1"/><path d="M-8 -13H8M-8 -9H8M-8 -5H8M-8 12H-5"/>
+</g>
+<text x="1060" y="481" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >3   Rebuild</text>
+<text x="1060" y="510" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Restore login + roles</text>
+</g>
+<g data-node="3">
+<g transform="translate(1060 593) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-13 -14H13Q18 -14 18 -9V6Q18 11 13 11H7V17L-2 11H-13Q-18 11 -18 6V-9Q-18 -14 -13 -14Z"/><circle cx="-9" cy="-1" r="1.5"/><circle cx="0" cy="-1" r="1.5"/><circle cx="9" cy="-1" r="1.5"/>
+</g>
+<text x="1060" y="661" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >4   Reopen chat</text>
+<text x="1060" y="690" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Then forum and forms</text>
+</g>
+<g data-node="4">
+<g transform="translate(629 593) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-18 16H18M-15 16V1H-9V16M-3 16V-4H3V16M9 16V-10H15V16M-13 -6L0 -12L13 -17"/><circle cx="-13" cy="-6" r="1.5"/><circle cx="0" cy="-12" r="1.5"/><circle cx="13" cy="-17" r="1.5"/>
+</g>
+<text x="629" y="661" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >5   Test externally</text>
+<text x="629" y="690" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Restart backups</text>
+</g>
+<g data-node="a">
+<g transform="translate(204 851) scale(2)" fill="none" stroke="#465b6c" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="25" rx="1"/><path d="M-10 -10L-4 -4L-10 2M0 2H9M-5 9V16M5 9V16M-11 16H11"/>
+</g>
+<text x="204" y="919" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Console gateway</text>
+<text x="204" y="948" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Independent link</text>
+</g>
+<g data-node="b">
+<g transform="translate(629 851) scale(2)" fill="none" stroke="#465b6c" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-17" width="36" height="9" rx="1"/><path d="M-14 -12.5h2M-9 -12.5h2"/><rect x="-18" y="-4.5" width="36" height="9" rx="1"/><path d="M-14 0.0h2M-9 0.0h2"/><rect x="-18" y="8" width="36" height="9" rx="1"/><path d="M-14 12.5h2M-9 12.5h2"/><path d="M-12 -8V-4.5M12 -8V-4.5M-12 4.5V8M12 4.5V8"/>
+</g>
+<text x="629" y="919" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Server repair</text>
+<text x="629" y="948" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >BMC + power</text>
+</g>
+<text x="207" y="597" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Time site and chat</text>
+<text x="207" y="631" text-anchor="middle" font-size="22" font-weight="400" fill="#19344b" >recovery separately.</text>
+<text x="1040" y="859" text-anchor="middle" font-size="22" font-weight="700" fill="#964619" >A console cannot reopen</text>
+<text x="1040" y="893" text-anchor="middle" font-size="22" font-weight="700" fill="#964619" >a suspended account.</text>
+</svg>

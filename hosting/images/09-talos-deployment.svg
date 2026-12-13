@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Talos · Deployment</title><desc id="desc">Three Talos nodes run pods in one rack. The release controller deploys workloads, CSI provisions QNAP volumes and the autoscaler adjusts replicas.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#2058ae"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="920" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="435" y="31" width="813" height="656" rx="22" fill="#edf5ff" stroke="#bed6ee" stroke-width="1.8"/>
+<text x="457" y="63" text-anchor="start" font-size="19" font-weight="700" fill="#2058ae" letter-spacing="0.8">ONE RACK  /  THREE TALOS NODES</text>
+<path d="M301 299L301 224" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="286" y="267.5" text-anchor="end" font-size="18" font-weight="700" fill="#2058ae" >pages</text>
+<path d="M134 343L253 343" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="193.5" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >HTTPS</text>
+<path d="M349 343L509 343" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="391" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >route</text>
+<path d="M605 343L780 343" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="692.5" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >requests</text>
+<path d="M876 343L1052 343" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="964.0" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >queries</text>
+<path d="M828 299L828 241" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<path d="M605 552L780 552" fill="none" stroke="#19344b" stroke-width="3.4" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="692.5" y="542" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >release</text>
+<path d="M828 508L828 453" fill="none" stroke="#19344b" stroke-width="3.4" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="813" y="486.5" text-anchor="end" font-size="18" font-weight="700" fill="#19344b" >deploy</text>
+<path d="M557 241L557 255L798 255L798 299" fill="none" stroke="#19344b" stroke-width="3.4" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="677.5" y="245" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >scales</text>
+<path d="M908 453L908 471L1100 471L1100 508" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="1004.0" y="461" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >CSI</text>
+<path d="M1148 343L1264 343L1264 797L1148 797" fill="none" stroke="#086b60" stroke-width="3.4" marker-end="url(#green)" stroke-linejoin="round"/>
+<path d="M1100 662L1100 753" fill="none" stroke="#086b60" stroke-width="3.4" marker-end="url(#green)" stroke-linejoin="round"/>
+<text x="1115" y="713.5" text-anchor="start" font-size="18" font-weight="700" fill="#086b60" >copy</text>
+<g data-node="v">
+<g transform="translate(86 343) scale(2)" fill="none" stroke="#243e56" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="0" cy="-9" r="8.5"/><path d="M-16 17A16 16 0 0 1 16 17Z"/>
+</g>
+<text x="86" y="411" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Visitor</text>
+</g>
+<g data-node="edge">
+<g transform="translate(301 343) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="0" cy="0" r="18"/><ellipse cx="0" cy="0" rx="8" ry="18"/><path d="M-18 0H18M-14 -11Q0 -5 14 -11M-14 11Q0 5 14 11"/>
+</g>
+<text x="301" y="411" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Cloudflare</text>
+<text x="301" y="440" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Public edge</text>
+</g>
+<g data-node="site">
+<g transform="translate(301 114) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="25" rx="1"/><path d="M-18 -9H18M-13 -12.5H-10M-8 -12.5H-5M-5 9V16M5 9V16M-11 16H11"/>
+</g>
+<text x="301" y="182" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Static website</text>
+<text x="301" y="211" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Object storage</text>
+</g>
+<g data-node="lb">
+<g transform="translate(557 343) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-13" width="36" height="26" rx="1"/><path d="M-18 -4H18M-18 4H18M-9 -13V-4M9 -13V-4M0 -4V4M-9 4V13M9 4V13"/>
+</g>
+<text x="557" y="411" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Ingress</text>
+<text x="557" y="440" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Rack firewall</text>
+</g>
+<g data-node="app">
+<g transform="translate(828 343) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-17" width="36" height="9" rx="1"/><path d="M-14 -12.5h2M-9 -12.5h2"/><rect x="-18" y="-4.5" width="36" height="9" rx="1"/><path d="M-14 0.0h2M-9 0.0h2"/><rect x="-18" y="8" width="36" height="9" rx="1"/><path d="M-14 12.5h2M-9 12.5h2"/><path d="M-12 -8V-4.5M12 -8V-4.5M-12 4.5V8M12 4.5V8"/>
+</g>
+<text x="828" y="411" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >App pods</text>
+<text x="828" y="440" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Forum, chat, forms</text>
+</g>
+<g data-node="db">
+<g transform="translate(1100 343) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<ellipse cx="0" cy="-13" rx="15" ry="5"/><path d="M-15 -13V13A15 5 0 0 0 15 13V-13"/>
+</g>
+<text x="1100" y="411" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Data pods</text>
+<text x="1100" y="440" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Local SSD + cache</text>
+</g>
+<g data-node="id">
+<g transform="translate(828 131) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-3 13H-13V-17H13V13H11M-9 -11H9M-9 -6H1M1 9V18L5 15L9 18V9"/><circle cx="5" cy="4" r="6"/>
+</g>
+<text x="828" y="199" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Identity pods</text>
+<text x="828" y="228" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >OIDC sign-in</text>
+</g>
+<g data-node="job">
+<g transform="translate(828 552) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M13.46 -3.86L17.73 -3.13L17.73 3.13L13.46 3.86L12.24 6.79L14.74 10.32L10.32 14.74L6.79 12.24L3.86 13.46L3.13 17.73L-3.13 17.73L-3.86 13.46L-6.79 12.24L-10.32 14.74L-14.74 10.32L-12.24 6.79L-13.46 3.86L-17.73 3.13L-17.73 -3.13L-13.46 -3.86L-12.24 -6.79L-14.74 -10.32L-10.32 -14.74L-6.79 -12.24L-3.86 -13.46L-3.13 -17.73L3.13 -17.73L3.86 -13.46L6.79 -12.24L10.32 -14.74L14.74 -10.32L12.24 -6.79Z"/><circle cx="0" cy="0" r="7"/>
+</g>
+<text x="828" y="619" text-anchor="middle" font-size="21.1" font-weight="700" fill="#19344b" >Release controller</text>
+<text x="828" y="649" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Reconcile pods</text>
+</g>
+<g data-node="git">
+<g transform="translate(557 552) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="-11" cy="-14" r="3.5"/><circle cx="11" cy="0" r="3.5"/><circle cx="11" cy="14" r="3.5"/><path d="M-7.5 -14H-4Q0 -14 0 -10V10Q0 14 4 14H7.5M0 -4Q0 0 4 0H7.5"/>
+</g>
+<text x="557" y="620" text-anchor="middle" font-size="23.0" font-weight="700" fill="#19344b" >Local forge + CI</text>
+<text x="557" y="649" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Local registry</text>
+</g>
+<g data-node="nas">
+<g transform="translate(1100 552) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="0" cy="0" r="18"/><circle cx="0" cy="0" r="7.5"/><circle cx="0" cy="0" r="3"/>
+</g>
+<text x="1100" y="620" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >QNAP · 10GbE</text>
+<text x="1100" y="649" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >CSI volumes</text>
+</g>
+<g data-node="ops">
+<g transform="translate(557 131) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-18 16H18M-15 16V1H-9V16M-3 16V-4H3V16M9 16V-10H15V16M-13 -6L0 -12L13 -17"/><circle cx="-13" cy="-6" r="1.5"/><circle cx="0" cy="-12" r="1.5"/><circle cx="13" cy="-17" r="1.5"/>
+</g>
+<text x="557" y="199" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Autoscaler</text>
+<text x="557" y="228" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Load metrics</text>
+</g>
+<g data-node="backup">
+<g transform="translate(1100 797) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<path d="M0 -18A18 18 0 1 1 -7 -16.6M-17 -17H-6V-6M0 -10V0L8 5"/>
+</g>
+<text x="1100" y="865" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Off-site backup</text>
+<text x="1100" y="894" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Encrypted copies</text>
+</g>
+<text x="463" y="784" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >A facility outage takes all three hosts offline.</text>
+<text x="463" y="825" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >A replacement pod still needs access to its data.</text>
+</svg>

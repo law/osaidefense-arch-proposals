@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="911" viewBox="0 0 1280 911" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">One signup endpoint and one member login</title><desc id="desc">The website and forum share the forms endpoint. Forum and chat register as separate clients of one OIDC login.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#2058ae"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="911" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="340" y="32" width="263" height="839" rx="22" fill="#edf5ff" stroke="#bed6ee" stroke-width="1.8"/>
+<text x="362" y="64" text-anchor="start" font-size="18" font-weight="700" fill="#2058ae" letter-spacing="0.8">PUBLIC SERVICES</text>
+<rect x="676" y="32" width="580" height="839" rx="22" fill="#ebf8f4" stroke="#adddd1" stroke-width="1.8"/>
+<text x="698" y="64" text-anchor="start" font-size="19" font-weight="700" fill="#086b60" letter-spacing="0.8">SHARED SERVICES</text>
+<path d="M148 245L148 367" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="163" y="312.0" text-anchor="start" font-size="18" font-weight="700" fill="#2058ae" >HTTPS</text>
+<path d="M196 388L290 388L290 161L423 161" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<path d="M196 411L423 411" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<path d="M196 434L290 434L290 661L423 661" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<path d="M519 161L764 161" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="641.5" y="151" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >signup</text>
+<path d="M860 161L1071 161" fill="none" stroke="#086b60" stroke-width="3.4" marker-end="url(#green)" stroke-linejoin="round"/>
+<text x="965.5" y="151" text-anchor="middle" font-size="18" font-weight="700" fill="#086b60" >write</text>
+<path d="M471 367L471 303L812 303L812 271" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="641.5" y="293" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >opt-in</text>
+<path d="M519 661L764 661" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="641.5" y="651" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >OIDC</text>
+<path d="M471 521L471 550L812 550L812 617" fill="none" stroke="#2058ae" stroke-width="3.4" marker-end="url(#blue)" stroke-linejoin="round"/>
+<text x="641.5" y="540" text-anchor="middle" font-size="18" font-weight="700" fill="#2058ae" >OIDC</text>
+<path d="M860 661L1071 661" fill="none" stroke="#086b60" stroke-width="3.4" marker-end="url(#green)" stroke-linejoin="round"/>
+<text x="965.5" y="651" text-anchor="middle" font-size="18" font-weight="700" fill="#086b60" >lookup</text>
+<path d="M196 798L471 798L471 771" fill="none" stroke="#19344b" stroke-width="3.4" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="296" y="788" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >API</text>
+<g data-node="user">
+<g transform="translate(148 135) scale(2)" fill="none" stroke="#243e56" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="-4" cy="-8" r="7"/><path d="M-18 16A14 14 0 0 1 10 16ZM7 -14A7 7 0 0 1 7 -1M10 2Q18 5 18 16H15"/>
+</g>
+<text x="148" y="203" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Visitors</text>
+<text x="148" y="232" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >and members</text>
+</g>
+<g data-node="cf">
+<g transform="translate(148 411) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<circle cx="0" cy="0" r="18"/><ellipse cx="0" cy="0" rx="8" ry="18"/><path d="M-18 0H18M-14 -11Q0 -5 14 -11M-14 11Q0 5 14 11"/>
+</g>
+<text x="148" y="479" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Cloudflare</text>
+<text x="148" y="508" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Public edge</text>
+</g>
+<g data-node="site">
+<g transform="translate(471 161) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="25" rx="1"/><path d="M-18 -9H18M-13 -12.5H-10M-8 -12.5H-5M-5 9V16M5 9V16M-11 16H11"/>
+</g>
+<text x="471" y="229" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Website</text>
+<text x="471" y="258" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Static pages</text>
+</g>
+<g data-node="forum">
+<g transform="translate(471 411) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<rect x="-18" y="-16" width="36" height="8" rx="1"/><path d="M-13 -12H6"/><rect x="-18" y="-4" width="36" height="8" rx="1"/><path d="M-13 0H6"/><rect x="-18" y="8" width="36" height="8" rx="1"/><path d="M-13 12H6"/>
+</g>
+<text x="471" y="479" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Forum</text>
+<text x="471" y="508" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Threads</text>
+</g>
+<g data-node="chat">
+<g transform="translate(471 661) scale(2)" fill="none" stroke="#254d6f" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-13 -14H13Q18 -14 18 -9V6Q18 11 13 11H7V17L-2 11H-13Q-18 11 -18 6V-9Q-18 -14 -13 -14Z"/><circle cx="-9" cy="-1" r="1.5"/><circle cx="0" cy="-1" r="1.5"/><circle cx="9" cy="-1" r="1.5"/>
+</g>
+<text x="471" y="729" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Chat</text>
+<text x="471" y="758" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Messages</text>
+</g>
+<g data-node="forms">
+<g transform="translate(812 161) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-13 -18H4L13 -9V18H-13ZM4 -18V-9H13M-8 -4H7M-8 2H7M-8 8H2"/>
+</g>
+<text x="812" y="229" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Forms</text>
+<text x="812" y="258" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Opt-in only</text>
+</g>
+<g data-node="data">
+<g transform="translate(1119 161) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<ellipse cx="0" cy="-13" rx="15" ry="5"/><path d="M-15 -13V13A15 5 0 0 0 15 13V-13"/>
+</g>
+<text x="1119" y="229" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Supporters</text>
+<text x="1119" y="258" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Consent history</text>
+</g>
+<g data-node="id">
+<g transform="translate(812 661) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<path d="M-3 13H-13V-17H13V13H11M-9 -11H9M-9 -6H1M1 9V18L5 15L9 18V9"/><circle cx="5" cy="4" r="6"/>
+</g>
+<text x="812" y="729" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Company login</text>
+<text x="812" y="758" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >OIDC provider</text>
+</g>
+<g data-node="roles">
+<g transform="translate(1119 661) scale(2)" fill="none" stroke="#20645e" stroke-width="1.75" stroke-linejoin="round">
+<ellipse cx="0" cy="-13" rx="15" ry="5"/><path d="M-15 -13V13A15 5 0 0 0 15 13V-13"/>
+</g>
+<text x="1119" y="729" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Accounts</text>
+<text x="1119" y="758" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Roles + mappings</text>
+</g>
+<g data-node="bot">
+<g transform="translate(148 798) scale(2)" fill="none" stroke="#243e56" stroke-width="1.75" stroke-linejoin="round">
+<path d="M13.46 -3.86L17.73 -3.13L17.73 3.13L13.46 3.86L12.24 6.79L14.74 10.32L10.32 14.74L6.79 12.24L3.86 13.46L3.13 17.73L-3.13 17.73L-3.86 13.46L-6.79 12.24L-10.32 14.74L-14.74 10.32L-12.24 6.79L-13.46 3.86L-17.73 3.13L-17.73 -3.13L-13.46 -3.86L-12.24 -6.79L-14.74 -10.32L-10.32 -14.74L-6.79 -12.24L-3.86 -13.46L-3.13 -17.73L3.13 -17.73L3.86 -13.46L6.79 -12.24L10.32 -14.74L14.74 -10.32L12.24 -6.79Z"/><circle cx="0" cy="0" r="7"/>
+</g>
+<text x="148" y="866" text-anchor="middle" font-size="24" font-weight="700" fill="#19344b" >Bots</text>
+<text x="148" y="895" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Scoped API</text>
+</g>
+<text x="968" y="410" text-anchor="middle" font-size="22" font-weight="700" fill="#086b60" >Forum and chat use separate client IDs.</text>
+<text x="968" y="449" text-anchor="middle" font-size="21" font-weight="400" fill="#19344b" >Both use the same member account.</text>
+<text x="968" y="829" text-anchor="middle" font-size="20" font-weight="400" fill="#086b60" >Optional federation and transactional email</text>
+</svg>

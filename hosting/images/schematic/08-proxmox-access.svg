@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1029" viewBox="0 0 1280 1029" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Proxmox · Access</title><desc id="desc">The storage VLAN carries disk traffic. Operators administer guests and QNAP privately. The out-of-band switch bypasses production routing.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#19344b"/></marker>
+<marker id="blue" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#106374"/></marker>
+<marker id="green" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#086b60"/></marker>
+<marker id="gold" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+<marker id="dash" markerUnits="userSpaceOnUse" orient="auto" markerWidth="14" markerHeight="12" refX="13" refY="6"><path d="M0 0L13 6L0 12L3 6Z" fill="#964619"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="1029" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="22" y="79" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="194" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="309" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="424" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="539" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="654" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<rect x="22" y="769" width="1236" height="1.5" rx="0" fill="#c5d4dc" stroke="none" stroke-width="0"/>
+<path d="M487.0 137L618.5 137" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="552.75" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >HTTPS</text>
+<path d="M929.5 137L979.0 137" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M487.0 252L618.5 252" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="552.75" y="242" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >DB client</text>
+<path d="M929.5 252L979.0 252" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M487.0 367L618.5 367" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="552.75" y="357" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >review</text>
+<path d="M929.5 367L979.0 367" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M487.0 482L618.5 482" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="552.75" y="472" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >MFA</text>
+<path d="M929.5 482L979.0 482" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M487.0 597L618.5 597" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<text x="552.75" y="587" text-anchor="middle" font-size="18" font-weight="700" fill="#19344b" >volumes</text>
+<path d="M929.5 597L979.0 597" fill="none" stroke="#19344b" stroke-width="2.6" marker-end="url(#ink)" stroke-linejoin="round"/>
+<path d="M487.0 712L618.5 712" fill="none" stroke="#964619" stroke-width="2.6" marker-end="url(#gold)" stroke-linejoin="round"/>
+<text x="552.75" y="702" text-anchor="middle" font-size="18" font-weight="700" fill="#964619" >console</text>
+<path d="M929.5 712L979.0 712" fill="none" stroke="#964619" stroke-width="2.6" marker-end="url(#gold)" stroke-linejoin="round"/>
+<path d="M487.0 827L618.5 827" fill="none" stroke="#086b60" stroke-width="2.6" marker-end="url(#green)" stroke-linejoin="round"/>
+<text x="552.75" y="817" text-anchor="middle" font-size="18" font-weight="700" fill="#086b60" >restore</text>
+<path d="M929.5 827L979.0 827" fill="none" stroke="#086b60" stroke-width="2.6" marker-end="url(#green)" stroke-linejoin="round"/>
+<g data-node="a0">
+<g transform="translate(237.0 100.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="248" height="73" rx="36.5" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="361" y="144" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Cloudflare</text>
+</g>
+<g data-node="b0">
+<g transform="translate(620.5 100.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ffffff" />
+</g>
+<text x="774" y="144" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Edge VLAN · firewall</text>
+</g>
+<g data-node="c0">
+<g transform="translate(981.0 100.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="1110" y="144" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >App VLAN</text>
+</g>
+<g data-node="a1">
+<g transform="translate(237.0 215.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="248" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="361" y="259" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >App VLAN</text>
+</g>
+<g data-node="b1">
+<g transform="translate(620.5 215.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ffffff" />
+</g>
+<text x="774" y="259" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Firewall allowlist</text>
+</g>
+<g data-node="c1">
+<g transform="translate(981.0 215.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M0 10V63C0 76 258 76 258 63V10Z" fill="#ffffff" />
+<ellipse cx="129.0" cy="10" rx="129.0" ry="9" fill="#ffffff"/>
+</g>
+<text x="1110" y="265" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Data VLAN</text>
+</g>
+<g data-node="a2">
+<g transform="translate(237.0 330.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M0 0H248V64C153.76 39 94.24 90 0 64Z" fill="#ffffff" />
+</g>
+<text x="361" y="369" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Build checks</text>
+</g>
+<g data-node="b2">
+<g transform="translate(620.5 330.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ffffff" />
+</g>
+<text x="774" y="374" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Ansible</text>
+</g>
+<g data-node="c2">
+<g transform="translate(981.0 330.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="1110" y="374" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >VM guests</text>
+</g>
+<g data-node="a3">
+<g transform="translate(237.0 445.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="248" height="73" rx="36.5" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="361" y="489" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Admin account</text>
+</g>
+<g data-node="b3">
+<g transform="translate(620.5 445.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ffffff" />
+</g>
+<text x="774" y="489" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >VPN · admin VLAN</text>
+</g>
+<g data-node="c3">
+<g transform="translate(981.0 445.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="1110" y="489" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Guest + QNAP</text>
+</g>
+<g data-node="a4">
+<g transform="translate(237.0 560.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="248" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="361" y="604" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Proxmox hosts</text>
+</g>
+<g data-node="b4">
+<g transform="translate(620.5 560.5)" stroke="#19344b" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ffffff" />
+</g>
+<text x="774" y="604" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Storage VLAN</text>
+</g>
+<g data-node="c4">
+<g transform="translate(981.0 560.5)" stroke="#19344b" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#ffffff" stroke="#19344b" stroke-width="2"/>
+</g>
+<text x="1110" y="604" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >QNAP · iSCSI</text>
+</g>
+<g data-node="a5">
+<g transform="translate(237.0 675.5)" stroke="#964619" stroke-width="2.2">
+<rect x="0" y="0" width="248" height="73" rx="2" fill="#fff6e7" stroke="#964619" stroke-width="2"/>
+</g>
+<text x="361" y="719" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >OOB gateway</text>
+</g>
+<g data-node="b5">
+<g transform="translate(620.5 675.5)" stroke="#964619" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#fff6e7" />
+</g>
+<text x="774" y="719" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Separate switch</text>
+</g>
+<g data-node="c5">
+<g transform="translate(981.0 675.5)" stroke="#964619" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#fff6e7" stroke="#964619" stroke-width="2"/>
+</g>
+<text x="1110" y="719" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >BMC + power</text>
+</g>
+<g data-node="a6">
+<g transform="translate(237.0 790.5)" stroke="#086b60" stroke-width="2.2">
+<path d="M0 10V63C0 76 248 76 248 63V10Z" fill="#ebf8f4" />
+<ellipse cx="124.0" cy="10" rx="124.0" ry="9" fill="#ebf8f4"/>
+</g>
+<text x="361" y="840" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Off-site backup</text>
+</g>
+<g data-node="b6">
+<g transform="translate(620.5 790.5)" stroke="#086b60" stroke-width="2.2">
+<path d="M20 0H287L307 36.5L287 73H20L0 36.5Z" fill="#ebf8f4" />
+</g>
+<text x="774" y="834" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Independent keys</text>
+</g>
+<g data-node="c6">
+<g transform="translate(981.0 790.5)" stroke="#086b60" stroke-width="2.2">
+<rect x="0" y="0" width="258" height="73" rx="2" fill="#ebf8f4" stroke="#086b60" stroke-width="2"/>
+</g>
+<text x="1110" y="834" text-anchor="middle" font-size="22" font-weight="700" fill="#19344b" >Clean host</text>
+</g>
+<text x="110" y="57" text-anchor="middle" font-size="19" font-weight="700" fill="#19344b" >ZONE</text>
+<text x="361" y="57" text-anchor="middle" font-size="19" font-weight="700" fill="#19344b" >INITIATOR</text>
+<text x="774" y="57" text-anchor="middle" font-size="19" font-weight="700" fill="#19344b" >CONTROL</text>
+<text x="1110" y="57" text-anchor="middle" font-size="19" font-weight="700" fill="#19344b" >DESTINATION</text>
+<text x="113" y="144" text-anchor="middle" font-size="21" font-weight="700" fill="#19344b" >Public edge</text>
+<text x="113" y="259" text-anchor="middle" font-size="21" font-weight="700" fill="#19344b" >Application</text>
+<text x="113" y="374" text-anchor="middle" font-size="21" font-weight="700" fill="#19344b" >Automation</text>
+<text x="113" y="489" text-anchor="middle" font-size="21" font-weight="700" fill="#19344b" >Management</text>
+<text x="113" y="604" text-anchor="middle" font-size="21" font-weight="700" fill="#19344b" >Storage</text>
+<text x="113" y="719" text-anchor="middle" font-size="21" font-weight="700" fill="#964619" >Hardware</text>
+<text x="113" y="834" text-anchor="middle" font-size="21" font-weight="700" fill="#086b60" >Recovery</text>
+<text x="640" y="940" text-anchor="middle" font-size="20" font-weight="700" fill="#19344b" >Deny all other inter-zone traffic.  Keep QNAP administration on the management VLAN.</text>
+<text x="640" y="985" text-anchor="middle" font-size="20" font-weight="400" fill="#19344b" >Build jobs have no production credentials. Only approved releases can reach the assigned service.</text>
+</svg>
